@@ -3,6 +3,11 @@ name: frontend-slides
 description: Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.
 ---
 
+<!-- PPT-PHILOSOPHY-REF -->
+## 设计哲学（强制）
+
+本 skill 生成任何 PPT 前，必须先读取并遵守仓库根目录的 `PHILOSOPHY.md`（10 条设计哲学，AST 的执行细则）。若当前工作目录找不到，用 Glob 搜索 `**/PHILOSOPHY.md` 定位。特别注意第 4 条「事实先于修辞」优先于本 skill 的杂志美学留白。
+
 # Frontend Slides
 
 Create zero-dependency, animation-rich HTML presentations that run entirely in the browser.

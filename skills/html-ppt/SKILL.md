@@ -3,6 +3,11 @@ name: html-ppt
 description: HTML PPT Studio — author professional static HTML presentations in many styles, layouts, and animations, all driven by templates. Use when the user asks for a presentation, PPT, slides, keynote, deck, slideshow, "幻灯片", "演讲稿", "做一份 PPT", "做一份 slides", a reveal-style HTML deck, a 小红书 图文, or any kind of multi-slide pitch/report/sharing document that should look tasteful and be usable with keyboard navigation. Triggers include keywords like "presentation", "ppt", "slides", "deck", "keynote", "reveal", "slideshow", "幻灯片", "演讲稿", "分享稿", "小红书图文", "talk slides", "pitch deck", "tech sharing", "technical presentation".
 ---
 
+<!-- PPT-PHILOSOPHY-REF -->
+## 设计哲学（强制）
+
+本 skill 生成任何 PPT 前，必须先读取并遵守仓库根目录的 `PHILOSOPHY.md`（10 条设计哲学，AST 的执行细则）。若当前工作目录找不到，用 Glob 搜索 `**/PHILOSOPHY.md` 定位。特别注意第 4 条「事实先于修辞」优先于本 skill 的杂志美学留白。
+
 # html-ppt — HTML PPT Studio
 
 Author professional HTML presentations as static files. One theme file = one

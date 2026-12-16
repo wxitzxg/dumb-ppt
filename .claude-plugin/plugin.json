@@ -1,0 +1,10 @@
+{
+  "name": "dumb-ppt",
+  "version": "1.0.0",
+  "description": "人感 PPT 技能集：AST 大纲导演 + 4 个渲染/增强/视频技能，统一遵守 10 条设计哲学（PHILOSOPHY.md）。",
+  "author": {
+    "name": "wxitzxg"
+  },
+  "license": "MIT",
+  "keywords": ["ppt", "slides", "html-presentation", "ast", "humanize"]
+}

@@ -3,6 +3,11 @@ name: guizang-ppt-skill
 description: 生成"电子杂志 × 电子墨水"风格的横向翻页网页 PPT（单 HTML 文件），含 WebGL 流体背景、衬线标题 + 非衬线正文、章节幕封、数据大字报、图片网格等模板。当用户需要制作分享 / 演讲 / 发布会风格的网页 PPT，或提到"杂志风 PPT"、"horizontal swipe deck"、"editorial magazine"、"e-ink presentation"时使用。
 ---
 
+<!-- PPT-PHILOSOPHY-REF -->
+## 设计哲学（强制）
+
+本 skill 生成任何 PPT 前，必须先读取并遵守仓库根目录的 `PHILOSOPHY.md`（10 条设计哲学，AST 的执行细则）。若当前工作目录找不到，用 Glob 搜索 `**/PHILOSOPHY.md` 定位。特别注意第 4 条「事实先于修辞」优先于本 skill 的杂志美学留白。
+
 # Magazine Web Ppt
 
 ## 这个 Skill 做什么
@@ -296,9 +301,10 @@ guizang-ppt-skill/
 
 **动效相关**:模板已把 Motion One 的加载和 5 种 recipe 逻辑全部内嵌到 `template.html` 底部的 module script。你不需要改 JS,只需要按 `layouts.md` 的骨架在 HTML 里加 `data-anim` / `data-animate` 即可。离线演示靠 `assets/motion.min.js`,断网时自动降级为"无动画但内容可读"。
 
-## 核心设计原则（哲学）
+## 核心设计原则（视觉层细则）
 
-> 这些原则是"一人公司"分享 PPT 的 5 轮迭代总结出来的。违反其中任何一条，视觉感都会垮。
+> 以下是本 skill 的**视觉美学**细则（"一人公司"分享 PPT 的 5 轮迭代总结），从属于仓库根目录 `PHILOSOPHY.md` 的 10 条设计哲学。
+> 两层冲突时，以 `PHILOSOPHY.md` 为准——尤其第 4 条「事实先于修辞」优先于下方第 2 条的极简留白。违反其中任何一条，视觉感都会垮。
 
 1. **克制优于炫技** — WebGL 背景只在 hero 页透出，普通页几乎看不见
 2. **结构优于装饰** — 不用阴影、不用浮动卡片、不用 padding box，一切信息靠**大字号 + 字体对比 + 网格留白**
