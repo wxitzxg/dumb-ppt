@@ -6,7 +6,7 @@ description: HTML PPT Studio — author professional static HTML presentations i
 <!-- PPT-PHILOSOPHY-REF -->
 ## 设计哲学（强制）
 
-本 skill 生成任何 PPT 前，必须先读取并遵守仓库根目录的 `PHILOSOPHY.md`（10 条设计哲学，AST 的执行细则）。若当前工作目录找不到，用 Glob 搜索 `**/PHILOSOPHY.md` 定位。特别注意第 4 条「事实先于修辞」优先于本 skill 的杂志美学留白。
+本 skill 生成任何 PPT 前，必须先读取并遵守仓库根目录的 `PHILOSOPHY.md`（11 条设计哲学，AST 的执行细则）。若当前工作目录找不到，用 Glob 搜索 `**/PHILOSOPHY.md` 定位。特别注意第 4 条「事实先于修辞」优先于本 skill 的杂志美学留白。
 
 # html-ppt — HTML PPT Studio
 
