@@ -11,12 +11,12 @@
 | 层 | 文件 | 回答什么 |
 |---|---|---|
 | **纲（战略层）** | `skills/humanize-ppt/` 内的 AST 理论 | 这场演讲要把受众从什么状态转移到什么状态？讲什么、为什么讲？ |
-| **目（战术层）** | [`PHILOSOPHY.md`](PHILOSOPHY.md) | 每页具体怎么做？11 条设计哲学（内容 / 节奏 / 边界）|
+| **目（战术层）** | [`PHILOSOPHY.md`](PHILOSOPHY.md) | 每页具体怎么做？12 条设计哲学（内容 / 节奏 / 边界）|
 
-**11 条原则速览**：
+**12 条原则速览**：
 
 - **内容哲学**：一页一主张 · 标题即结论 · 页内自洽 · 事实先于修辞
-- **节奏哲学**：披露即节奏 · 图文同频 · 环节级联动（图内环节与文字同步点亮）
+- **节奏哲学**：披露即节奏 · 图文同频 · 环节级联动（图内环节与文字同步点亮）· 逻辑图形化（核心逻辑要有图的锚点，图不行就改图）
 - **边界哲学**：三问定内容 · 一个例子贯穿 · 术语零漂移 · 细节外置
 
 `PHILOSOPHY.md` 是原则的**唯一事实来源**（见 [ADR-0001](docs/adr/0001-design-principles-ssot.md)）。5 个 skill 只引用、不复制，改一处全链生效。
@@ -54,11 +54,11 @@ claude --plugin-dir /path/to/dumb-ppt
 
 - **最快**：直接说"用 html-ppt 做一份关于 XX 的 PPT"，或 `/dumb-ppt:guizang-ppt-skill`
 - **高质量**：先 `/dumb-ppt:humanize-ppt` 产出 6 份契约，确认大纲后再渲染
-- 无论哪条路径，各 skill 都会先读取 `PHILOSOPHY.md` 并遵守 11 条原则
+- 无论哪条路径，各 skill 都会先读取 `PHILOSOPHY.md` 并遵守 12 条原则
 
 ## 文档索引
 
-- `PHILOSOPHY.md` — 11 条设计哲学（单一事实来源）
+- `PHILOSOPHY.md` — 12 条设计哲学（单一事实来源）
 - `CONTEXT.md` — 术语与关系表
 - `docs/adr/0001-design-principles-ssot.md` — 架构决策记录
 
