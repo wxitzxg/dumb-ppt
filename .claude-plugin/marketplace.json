@@ -1,0 +1,16 @@
+{
+  "name": "dumb-ppt",
+  "owner": {
+    "name": "wxitzxg"
+  },
+  "description": "dumb-ppt marketplace: 人感 PPT 技能集，作为可安装的 Claude Code plugin。",
+  "plugins": [
+    {
+      "name": "dumb-ppt",
+      "source": "./",
+      "description": "人感 PPT 技能集：AST 大纲导演 + 4 个渲染/增强/视频技能，统一遵守 10 条设计哲学（PHILOSOPHY.md）。",
+      "category": "productivity",
+      "keywords": ["ppt", "slides", "html-presentation", "ast", "humanize"]
+    }
+  ]
+}

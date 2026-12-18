@@ -5,6 +5,15 @@
   "author": {
     "name": "wxitzxg"
   },
+  "homepage": "https://github.com/wxitzxg/dumb-ppt",
+  "repository": "https://github.com/wxitzxg/dumb-ppt",
   "license": "MIT",
-  "keywords": ["ppt", "slides", "html-presentation", "ast", "humanize"]
+  "keywords": ["ppt", "slides", "html-presentation", "ast", "humanize"],
+  "skills": [
+    "./skills/frontend-slides",
+    "./skills/guizang-ppt-skill",
+    "./skills/html-ppt",
+    "./skills/humanize-ppt",
+    "./skills/remotion-video-toolkit"
+  ]
 }
